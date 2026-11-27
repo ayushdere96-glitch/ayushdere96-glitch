@@ -1,4 +1,3 @@
-
 <!-- ===================== HEADER ===================== -->
 
 <div align="center">
@@ -12,7 +11,7 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=ayushdere96-glitch&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
   <img src="https://img.shields.io/github/followers/ayushdere96-glitch?style=for-the-badge&color=2563EB&label=FOLLOWERS"/>
-  <img src="https://img.shields.io/github/stars/ayushdere96-glitch?style=for-the-badge&color=F59E0B&label=GITHUB+STARS"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fayushdere96-glitch&query=%24.public_repos&style=for-the-badge&color=F59E0B&label=PUBLIC+REPOS"/>
 </p>
 
 </div>
@@ -89,7 +88,7 @@ Hello! I'm **Ayush Dere**, an aspiring Generative AI Engineer passionate about b
 ### 🗄️ Databases & Frameworks
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,flask,docker,azure"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,flask,docker,azure"/>
 </p>
 
 ---
@@ -174,6 +173,46 @@ Exploring and building applications around:
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🎙️ Jarvis Voice Assistant</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/AI-Voice%20Assistant-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-Live%20API-4285F4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-Desktop%20App-3776AB?style=flat-square"/>
+</p>
+
+A JARVIS-style desktop voice assistant for Windows, macOS and Linux, powered by the Gemini Live API with a holographic PyQt6 HUD, plugin system and browser/OS automation.
+
+<p align="center">
+<a href="https://github.com/ayushdere96-glitch/Jarvis-voice-assistant">
+<img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🐍 Python Mini Projects</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Beginner%20Friendly-3776AB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Projects-5-22D3EE?style=flat-square"/>
+</p>
+
+A collection of five command-line Python apps: Password Manager, Student Result Manager, Bill Divider, Calendar and OTP Generator.
+
+<p align="center">
+<a href="https://github.com/ayushdere96-glitch/Mini---Projects">
+<img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -216,7 +255,7 @@ Exploring and building applications around:
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayushdere96-glitch&bg_color=1a1b27&color=9B8CFF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Ayush's%20Contribution%20Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayushdere96-glitch&bg_color=1a1b27&color=9B8CFF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Ayush%27s%20Contribution%20Graph"/>
 
 </div>
 
